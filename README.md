@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="https://suijian.yangonly.com/packages/1.6.4/SuiJian-Setup-1.6.4-x64.exe"><img width="47%" src="assets/windows.png" alt="下载 Windows x64 安装程序"></a>
+  <a href="https://suijian.yangonly.com/packages/1.6.4/SuiJian-Setup-1.6.4-x64.exe"><picture><source media="(max-width: 760px)" srcset="assets/windows-mobile.png"><img width="47%" src="assets/windows.png" alt="下载 Windows x64 安装程序"></picture></a>
   &nbsp;
-  <a href="https://suijian.yangonly.com/packages/1.6.4/SuiJian-Android-1.6.4-arm64.apk"><img width="47%" src="assets/android.png" alt="下载 Android ARM64 原生 APK"></a>
+  <a href="https://suijian.yangonly.com/packages/1.6.4/SuiJian-Android-1.6.4-arm64.apk"><picture><source media="(max-width: 760px)" srcset="assets/android-mobile.png"><img width="47%" src="assets/android.png" alt="下载 Android ARM64 原生 APK"></picture></a>
 </p>
 
 <p align="center">
-  <strong>v1.6.4 稳定版</strong> &nbsp; · &nbsp; <a href="https://suijian.yangonly.com/">功能演示</a> &nbsp; · &nbsp; <a href="https://suijian.yangonly.com/#connect">连接指南</a> &nbsp; · &nbsp; <a href="https://suijian.yangonly.com/updates/">扫码下载与更新</a>
+  <strong>v1.6.4 稳定版</strong> &nbsp; · &nbsp; <a href="https://suijian.yangonly.com/#connect">连接指南</a> &nbsp; · &nbsp; <a href="https://suijian.yangonly.com/updates/">下载与更新</a>
 </p>
 
 ## 先装两端，再连一次
